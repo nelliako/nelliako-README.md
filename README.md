@@ -1,11 +1,21 @@
 <h1 align="center">Hi 👋, I'm Nellia</h1>
-<h3 align="center">MSc Computer Science student at the University of Nottingham, building on a social sciences foundation from UCL. Focussing on Python development and data analysis.</h3>
+<h3 align="center">MSc Computer Science student at the University of Nottingham, building on a social sciences foundation from UCL. Focussing on Python development, data analysis and product management.</h3>
 
 - 🔭 My latest projects are [NHS Data Viz](https://github.com/nelliako/NHS-data-visualisation) and [UK Immigration Map](https://github.com/nelliako/UK_immigration_map)
 
 - 🌱 I’m currently studying **MSc Computer Science at the University of Nottingham**
 
 - 📫 You can reach out to me at **nellia.kornilova@gmail.com**
+
+My technical skills, as evidenced in my pinned projects here and on my portfolio page, are:
+-Python
+-SQL
+-Interactive data visualisation in Tableau and Observable
+-Javascript
+-PHP
+-Object-Oriented Programming
+-Background in networks, databases, and data science with machine learning
+-Research skills (literature review, research planning etc)
 
 <p align="left">
 </p>
