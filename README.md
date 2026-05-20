@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Nellia</h1>
-<h3 align="center">MSc Computer Science student at the University of Nottingham, building on a social sciences foundation from UCL. Focussing on Python development, data analysis and product management.</h3>
+<h3 align="center">MSc Computer Science student at the University of Nottingham, building on a social sciences foundation from UCL. I focus on software development with Python, data analysis and product management.</h3>
 
 - 🔭 My latest projects are [NHS Data Viz](https://github.com/nelliako/NHS-data-visualisation) and [UK Immigration Map](https://github.com/nelliako/UK_immigration_map)
 
