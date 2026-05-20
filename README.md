@@ -8,13 +8,21 @@
 - 📫 You can reach out to me at **nellia.kornilova@gmail.com**
 
 My technical skills, as evidenced in my pinned projects here and on my portfolio page, are:
+
 -Python
+
 -SQL
+
 -Interactive data visualisation in Tableau and Observable
+
 -Javascript
+
 -PHP
+
 -Object-Oriented Programming
--Background in networks, databases, and data science with machine learning
+
+-Background in networks, databases, and data science with machine learning including scikit-learn
+
 -Research skills (literature review, research planning etc)
 
 <p align="left">
