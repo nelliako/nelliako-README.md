@@ -6,8 +6,9 @@
 - 🌱 I’m currently studying **MSc Computer Science at the University of Nottingham**
 
 - 📫 You can reach out to me at **nellia.kornilova@gmail.com**
+  
 
-My technical skills, as evidenced in my pinned projects here, are:
+**My technical skills, as evidenced in my pinned projects here, are:**
 
 -Python
 
