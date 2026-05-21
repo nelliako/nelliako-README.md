@@ -7,7 +7,7 @@
 
 - 📫 You can reach out to me at **nellia.kornilova@gmail.com**
 
-My technical skills, as evidenced in my pinned projects here and on my portfolio page, are:
+My technical skills, as evidenced in my pinned projects here, are:
 
 -Python
 
