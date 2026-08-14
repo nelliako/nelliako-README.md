@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Nellia</h1>
-<h3 align="center">MSc Computer Science student at the University of Nottingham, building on a social sciences BA from UCL and operations experience at startups.</h3>
+<h3 align="center">MSc Computer Science student at the University of Nottingham, building on a social sciences BA from UCL and business operations experience at high-growth startups.</h3>
 
 - 🔭 My latest projects are [Hospital Managment System](https://github.com/nelliako/hospital_system), [NHS Data Viz](https://github.com/nelliako/NHS-data-visualisation), [Machine Learning Project](https://github.com/nelliako/machine_learning_diabetic_data) and [UK Immigration Map](https://github.com/nelliako/UK_immigration_map)
 
